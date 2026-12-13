@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; background: #eef2f7; margin: 0; }
+.chat { max-width: 480px; margin: 20px auto; background: white; border-radius: 12px; overflow: hidden; }
+.chat__entete { display: flex; gap: 8px; align-items: center; padding: 10px; background: #2E75B6; color: white; }
+.chat__entete h1 { flex: 1; font-size: 1.2rem; margin: 0; }
+.messages { height: 350px; overflow-y: auto; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.message { max-width: 75%; padding: 8px 12px; border-radius: 12px; }
+.message--bot { background: #D6E4F0; align-self: flex-start; }
+.message--user { background: #2E75B6; color: white; align-self: flex-end; }
+.formulaire { display: flex; gap: 8px; padding: 10px; border-top: 1px solid #ddd; }
+.formulaire input { flex: 1; padding: 8px; }
+.chat--sombre { background: #1e1e1e; color: white; }
+.chat--sombre .formulaire { border-color: #444; }
+.chat--sombre .message--bot { background: #3a3a3a; }
